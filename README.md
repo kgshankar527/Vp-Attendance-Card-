@@ -3,7 +3,10 @@
 # 📋 Attendance Card & Monthly Salary Sheet
 ### **स्मार्ट ऑफ़लाइन वर्कर अटेंडेंस, ओवरटाइम और पेरोल मैनेजमेंट सिस्टम**
 
-`HTML5` • `CSS3` • `Vanilla JavaScript` • `100% Offline Ready` • `Zero Dependencies`
+[![Author](https://img.shields.io/badge/Author-Gauri%20Shankar%20Katara-blue)](#)
+[![Date](https://shields.io)](#)
+[![Language](https://img.shields.io/badge/Language-HTML%20%7C%20CSS%20%7C%20JavaScript-orange)](#)
+[![Status](https://shields.io)](#)
 
 *एक हल्का, तेज़ और बिना इंटरनेट चलने वाला सिंगल-फ़ाइल वेब एप्लिकेशन—जिसे विशेष रूप से छोटे व्यवसायों, फ़ैक्ट्रियों, ठेकेदारों और दुकानों के वर्कर्स की दैनिक उपस्थिति, ओवरटाइम (All Time), एडवांस (उपादेयता) और मासिक सैलरी का सटीक हिसाब रखने के लिए डिज़ाइन किया गया है।*
 
@@ -111,5 +114,5 @@ attendance-card-salary-sheet/
 ---
 
 <div align="center">
-  <sub>Built with ❤️ by <b>kgshankar</b> • Made for Simple & Fast Workforce Management</sub>
+  <sub>Built with ❤️ by <b>Gauri Shankar Katara</b> (<a href="https://github.com">@kgshankar</a>) • Made for Simple & Fast Workforce Management</sub>
 </div>

@@ -11,7 +11,7 @@
 
 *एक हल्का, तेज़ और बिना इंटरनेट चलने वाला सिंगल-फ़ाइल वेब एप्लिकेशन—जिसे विशेष रूप से छोटे व्यवसायों, फ़ैक्ट्रियों, ठेकेदारों और दुकानों के वर्कर्स की दैनिक उपस्थिति, ओवरटाइम (All Time), एडवांस (उपादेयता) और मासिक सैलरी का सटीक हिसाब रखने के लिए डिज़ाइन किया गया है।*
 
-[🚀 Live Demo (GitHub Pages)](https://github.io) • [📸 Screenshots](#-स्क्रीनशॉट्स-screenshots) • [✨ Features](#-मुख्य-विशेषताएँ-key-features) • [📖 User Guide](#-उपयोग-कैसे-करें-quick-start-guide)
+[🚀 Live Demo (GitHub Pages)](https://kgshankar527.github.io/Vp-Attendance-Card-/) • [📸 Screenshots](#-स्क्रीनशॉट्स-screenshots) • [✨ Features](#-मुख्य-विशेषताएँ-key-features) • [📖 User Guide](#-उपयोग-कैसे-करें-quick-start-guide)
 
 </div>
 

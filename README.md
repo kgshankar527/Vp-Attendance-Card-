@@ -3,16 +3,11 @@
 # 📋 Attendance Card & Monthly Salary Sheet
 ### **स्मार्ट ऑफ़लाइन वर्कर अटेंडेंस, ओवरटाइम और पेरोल मैनेजमेंट सिस्टम**
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Offline Ready](https://shields.io)
-![Zero Dependencies](https://shields.io)
-
+`HTML5` • `CSS3` • `Vanilla JavaScript` • `100% Offline Ready` • `Zero Dependencies`
 
 *एक हल्का, तेज़ और बिना इंटरनेट चलने वाला सिंगल-फ़ाइल वेब एप्लिकेशन—जिसे विशेष रूप से छोटे व्यवसायों, फ़ैक्ट्रियों, ठेकेदारों और दुकानों के वर्कर्स की दैनिक उपस्थिति, ओवरटाइम (All Time), एडवांस (उपादेयता) और मासिक सैलरी का सटीक हिसाब रखने के लिए डिज़ाइन किया गया है।*
 
-[🚀 Live Demo (GitHub Pages)](https://kgshankar527.github.io/Vp-Attendance-Card-/) • [📸 Screenshots](#-स्क्रीनशॉट्स-screenshots) • [✨ Features](#-मुख्य-विशेषताएँ-key-features) • [📖 User Guide](#-उपयोग-कैसे-करें-quick-start-guide)
+[📸 स्क्रीनशॉट्स](#-स्क्रीनशॉट्स-screenshots) • [✨ मुख्य विशेषताएँ](#-मुख्य-विशेषताएँ-key-features) • [🧮 सैलरी फ़ॉर्मूला](#-सैलरी-कैलकुलेशन-फ़ॉर्मूला-calculation-logic) • [📖 उपयोग गाइड](#-उपयोग-कैसे-करें-quick-start-guide)
 
 </div>
 
@@ -20,7 +15,7 @@
 
 ## 🎯 परिचय (Overview)
 
-पारंपरिक कागज़ी रजिस्टर में हाज़िरी जोड़ने, ओवरटाइम के घंटे गिनने और एडवांस (उपादेयता) घटाने में अक्सर गलतियाँ होती हैं और समय भी बहुत लगता है। **Attendance Card & Monthly Salary Sheet** इस पूरी प्रक्रिया को डिजिटल और स्वचालित (Automated) बनाता है—वह भी **बिना किसी सर्वर, इंटरनेट या लॉगिन** के।
+> **क्यों खास है?** पारंपरिक कागज़ी रजिस्टर में हाज़िरी जोड़ने, ओवरटाइम के घंटे गिनने और एडवांस (उपादेयता) घटाने में अक्सर गलतियाँ होती हैं और समय भी बहुत लगता है। **Attendance Card & Monthly Salary Sheet** इस पूरी प्रक्रिया को डिजिटल और स्वचालित (Automated) बनाता है—वह भी **बिना किसी सर्वर, इंटरनेट या लॉगिन** के।
 
 ---
 
@@ -45,13 +40,13 @@
 यह सिस्टम पूरी पारदर्शिता के साथ निम्नलिखित फ़ॉर्मूले का उपयोग करता है:
 
 * **कुल कार्यदिवस (Effective Days):**
-  \[\text{Effective Days} = \text{Present (P)} + (\text{Half Day (½)} \times 0.5)\]
+  `Effective Days = Present (P) + (Half Day × 0.5)`
 * **ओवरटाइम दर (All Time Rate / Hr):**
-  \[\text{OT Rate} = \text{Custom Hourly Rate} \quad \text{अथवा} \quad \frac{\text{Rate / Day}}{8}\]
+  `OT Rate = Custom Hourly Rate` (यदि खाली छोड़ा जाए तो `Rate / Day ÷ 8` अपने आप लागू होता है)
 * **कुल वेतन (Gross Salary):**
-  \[\text{Gross Salary} = (\text{Effective Days} \times \text{Rate / Day}) + (\text{Total All Time Hrs} \times \text{OT Rate})\]
+  `Gross Salary = (Effective Days × Rate / Day) + (Total All Time Hrs × OT Rate)`
 * **शुद्ध देय वेतन (Net Payable Salary):**
-  \[\text{Net Salary} = \text{Gross Salary} - \text{कुल उपादेयता (Total Advance)}\]
+  `Net Salary = Gross Salary - कुल उपादेयता (Total Advance)`
 
 ---
 
@@ -59,7 +54,7 @@
 
 ### 1️⃣ दैनिक अटेंडेंस कार्ड (Individual Attendance Card)
 <div align="center">
-  <img src="screenshots/IMG_20261207_003738.jpg" alt="Attendance Card View" width="85%" style="border:1px solid #ddd; border-radius:8px;">
+  <img src="screenshots/IMG_20261207_003738.jpg" alt="Attendance Card View" width="85%">
 </div>
 <p align="center"><i>एडिटेबल कंपनी हेडर, ऑटो-वॉटरमार्क लोगो, वर्कर विवरण और दैनिक उपस्थिति व उपादेयता एंट्री।</i></p>
 
@@ -67,7 +62,7 @@
 <summary><b>📊 2️⃣ सभी वर्कर्स की मासिक सैलरी शीट देखने के लिए क्लिक करें (All Workers Monthly Report)</b></summary>
 <br>
 <div align="center">
-  <img src="screenshots/IMG_20261207_003811.jpg" alt="Monthly Salary Report" width="85%" style="border:1px solid #ddd; border-radius:8px;">
+  <img src="screenshots/IMG_20261207_003811.jpg" alt="Monthly Salary Report" width="85%">
 </div>
 <p align="center"><i>एक ही क्लिक में सभी वर्कर्स की मासिक उपस्थिति, ओवरटाइम, उपादेयता कटौती और Grand Total की रिपोर्ट।</i></p>
 </details>
@@ -76,7 +71,7 @@
 <summary><b>🖨️ 3️⃣ 1-पेज A4 PDF प्रिंट लेआउट देखने के लिए क्लिक करें (Single-Page PDF Print View)</b></summary>
 <br>
 <div align="center">
-  <img src="screenshots/IMG_20261207_003847.jpg" alt="1-Page PDF Print View" width="85%" style="border:1px solid #ddd; border-radius:8px;">
+  <img src="screenshots/IMG_20261207_003847.jpg" alt="1-Page PDF Print View" width="85%">
 </div>
 <p align="center"><i>बिना किसी अनावश्यक बटन के साफ़-सुथरा A4 प्रिंट और PDF लेआउट।</i></p>
 </details>
@@ -100,7 +95,7 @@ attendance-card-salary-sheet/
 
 ## 📖 उपयोग कैसे करें (Quick Start Guide)
 
-1. **डाउनलोड करें या लाइव खोलें:** इस रिपॉज़िटरी से `index.html` फ़ाइल डाउनलोड करें (या ऊपर दिए गए **Live Demo** लिंक पर क्लिक करें)।
+1. **डाउनलोड करें:** इस रिपॉज़िटरी से `index.html` फ़ाइल डाउनलोड करें।
 2. **ब्राउज़र में चलाएं:** फ़ाइल को **Google Chrome**, **Microsoft Edge** या **Safari** में खोलें—इसके लिए इंटरनेट की आवश्यकता नहीं है।
 3. **कंपनी और वर्कर सेटअप:** सबसे ऊपर क्लिक करके अपनी **कंपनी का नाम** व **पता** लिखें, फिर `+ Add Worker` पर क्लिक करके वर्कर्स जोड़ें।
 4. **दैनिक एंट्री करें:** महीना और दैनिक रेट (`Rate / Day`) भरें, फिर रोज़ाना की हाज़िरी (`P`, `A`, `½`), ओवरटाइम घंटे और उपादेयता दर्ज करें।
@@ -116,5 +111,5 @@ attendance-card-salary-sheet/
 ---
 
 <div align="center">
-  <sub>Built with ❤️ by <a href="https://github.com">kgshankar</a> • Made for Simple & Fast Workforce Management</sub>
+  <sub>Built with ❤️ by <b>kgshankar</b> • Made for Simple & Fast Workforce Management</sub>
 </div>

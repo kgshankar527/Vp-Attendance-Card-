@@ -1,5 +1,11 @@
 # 📋 डिजिटल अटेंडेंस कार्ड और सैलरी शीट (Attendance Card & Salary Sheet)
----kgshankar527.github.io/Vp-Attendance-Card-/---
+
+[![Author](https://img.shields.io/badge/Author-Gauri%20Shankar%20Katara-blue)](#)  
+[![Date](https://img.shields.io/badge/Date-2026--12--06-brightgreen)](#)  
+[![Language](https://img.shields.io/badge/Language-HTML%20%7C%20CSS%20%7C%20JavaScript-orange)](#)  
+
+- [Smart Attendance Card](https://kgshankar527.github.io/My-projects/Project1/)  
+
 
 यह एक हल्का, ऑफलाइन चलने वाला (Browser-based) वेब एप्लिकेशन है, जिसे छोटे व्यवसायों, ठेकेदारों और कारखानों के कर्मचारियों (Workers) की दैनिक उपस्थिति (Attendance), ओवरटाइम (All Time), उपादेयता/एडवांस (Advance) और मासिक वेतन (Salary) का हिसाब रखने के लिए बनाया गया है।
 

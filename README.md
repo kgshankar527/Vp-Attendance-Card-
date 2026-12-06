@@ -115,5 +115,5 @@ attendance-card-salary-sheet/
 ---
 
 <div align="center">
-  <sub>Built with ❤️ by <a href="https://github.com">kgshank</a> • Made for Simple & Fast Workforce Management</sub>
+  <sub>Built with ❤️ by <a href="https://github.com">kgshankar</a> • Made for Simple & Fast Workforce Management</sub>
 </div>

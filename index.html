@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attendance Card & Salary Sheet</title>
+<style>
+  * { box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #e9ecef; margin: 0; padding: 10px; color: #222; }
+  
+  .card {
+    max-width: 800px;
+    margin: auto;
+    background: #fff;
+    border: 2px solid #2c3e50;
+    border-radius: 6px;
+    padding: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Dynamic Watermark */
+  .watermark {
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-18deg);
+    width: 310px;
+    height: 310px;
+    border-radius: 50%;
+    border: 12px solid rgba(176, 48, 96, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 105px;
+    font-weight: 900;
+    color: rgba(176, 48, 96, 0.08);
+    letter-spacing: 2px;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+    text-align: center;
+    line-height: 1;
+  }
+
+  .card > *:not(.watermark) {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Header */
+  .header-box {
+    text-align: center;
+    border-bottom: 2px solid #b03060;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+    position: relative;
+  }
+  .header-top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+  .backup-group {
+    display: flex;
+    gap: 5px;
+  }
+  .btn-top-util {
+    background: #f1f3f5;
+    color: #333;
+    border: 1px solid #ced4da;
+    padding: 4px 9px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .btn-top-util:hover { background: #e2e6ea; }
+  .btn-export { background: #e8f5e9; color: #1b5e20; border-color: #a5d6a7; }
+  .btn-import { background: #e3f2fd; color: #0d47a1; border-color: #90caf9; }
+
+  .editable-field {
+    outline: none;
+    border: 1px dashed transparent;
+    border-radius: 4px;
+    padding: 2px 6px;
+    transition: 0.2s;
+    min-width: 140px;
+    display: inline-block;
+  }
+  .editable-field:hover, .editable-field:focus {
+    border-color: #b03060;
+    background: #fff8fa;
+  }
+  .editable-field:empty:before {
+    content: attr(data-placeholder);
+    color: #999;
+    font-weight: normal;
+    font-style: italic;
+  }
+
+  h1.company-name {
+    color: #b03060;
+    margin: 0;
+    font-size: 23px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  .addr {
+    font-size: 13px;
+    color: #555;
+    margin-top: 3px;
+  }
+
+  /* Top Controls */
+  .top-controls {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 10px;
+    transition: all 0.2s ease;
+  }
+  .top-controls.hidden {
+    display: none;
+  }
+  .control-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+  .control-row:last-child { margin-bottom: 0; }
+  .control-group {
+    flex: 1 1 145px;
+    display: flex;
+    flex-direction: column;
+  }
+  .control-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 3px;
+  }
+  .control-group select, .control-group input {
+    padding: 6px 8px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 14px;
+    background: #fff;
+    width: 100%;
+  }
+  .worker-actions {
+    display: flex;
+    gap: 5px;
+    margin-top: 4px;
+  }
+  .btn-sm {
+    padding: 4px 9px;
+    font-size: 12px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: #fff;
+  }
+  .btn-add { background: #198754; }
+  .btn-edit { background: #0d6efd; }
+  .btn-del { background: #dc3545; }
+  .save-badge {
+    font-size: 11px;
+    color: #198754;
+    font-weight: 600;
+    align-self: flex-end;
+    margin-left: auto;
+  }
+
+  /* Worker Info Card */
+  .info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid #333;
+    background: rgba(252, 248, 250, 0.85);
+    margin-bottom: 10px;
+    font-size: 13.5px;
+  }
+  .info-item {
+    padding: 6px 10px;
+    border-bottom: 1px solid #ccc;
+    border-right: 1px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .info-item:nth-child(2n) { border-right: none; }
+  .info-item:nth-last-child(-n+2) { border-bottom: none; }
+  .info-label { font-weight: 600; color: #555; white-space: nowrap; }
+  .info-val { font-weight: bold; color: #111; text-align: right; }
+
+  /* Frozen Scrollable Attendance Table */
+  .table-wrapper {
+    max-height: 410px;
+    overflow-y: auto;
+    overflow-x: auto;
+    border: 1px solid #333;
+    position: relative;
+    background: transparent;
+  }
+  table.att-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 480px;
+    background: transparent;
+  }
+  table.att-table th, table.att-table td {
+    border: 1px solid #999;
+    padding: 4px 6px;
+    text-align: center;
+    font-size: 13.5px;
+  }
+  table.att-table thead th {
+    position: sticky;
+    top: 0;
+    background: #2c3e50;
+    color: #fff;
+    z-index: 3;
+    padding: 7px 6px;
+  }
+  table.att-table th:first-child,
+  table.att-table td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    font-weight: bold;
+    border-right: 2px solid #666;
+  }
+  table.att-table thead th:first-child {
+    z-index: 4;
+    background: #1a252f;
+  }
+  table.att-table tbody td:first-child {
+    background: rgba(241, 243, 245, 0.92);
+  }
+  table.att-table tbody tr:nth-child(even) td:not(:first-child) {
+    background: rgba(250, 250, 250, 0.65);
+  }
+  table.att-table tbody tr:nth-child(odd) td:not(:first-child) {
+    background: rgba(255, 255, 255, 0.65);
+  }
+  table.att-table tbody tr:hover td {
+    background: rgba(255, 243, 205, 0.85) !important;
+  }
+
+  select.st {
+    width: 100%;
+    border: none;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+    outline: none;
+    background: transparent;
+    cursor: pointer;
+  }
+  input.num-input {
+    width: 100%;
+    border: none;
+    text-align: center;
+    font-size: 13.5px;
+    outline: none;
+    background: transparent;
+  }
+  input.num-input:focus {
+    background: #eef6ff;
+    border-radius: 3px;
+  }
+
+  /* Summary & Calculation Section */
+  .summary-section {
+    margin-top: 10px;
+    transition: all 0.2s ease;
+  }
+  .summary-section.hidden {
+    display: none !important;
+  }
+  .total-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border: 1px solid #333;
+    background: rgba(248, 249, 250, 0.9);
+    text-align: center;
+  }
+  .total-box {
+    padding: 6px 4px;
+    border-right: 1px solid #ccc;
+    font-size: 12px;
+    font-weight: 600;
+    color: #444;
+  }
+  .total-box:last-child { border-right: none; }
+  .total-box span {
+    display: block;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 2px;
+  }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border: 1px solid #333;
+    border-top: none;
+    background: rgba(255, 248, 250, 0.92);
+    text-align: center;
+  }
+  .calc-box {
+    padding: 7px 4px;
+    border-right: 1px solid #ccc;
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+  }
+  .calc-box:last-child { border-right: none; }
+  .calc-box span {
+    display: block;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 2px;
+  }
+
+  .green { color: #177a2e; }
+  .red { color: #c00; }
+  .gold { color: #8a6d00; }
+  .blue { color: #1a3a5a; }
+  .purple { color: #b03060; }
+
+  /* Footer & Editable Signatures */
+  .sign-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 24px;
+    padding: 0 12px;
+    font-size: 13.5px;
+    font-weight: 600;
+    gap: 20px;
+  }
+  .sign-block {
+    text-align: center;
+    min-width: 180px;
+  }
+  .sign-val {
+    min-height: 22px;
+    border-bottom: 1.5px solid #333;
+    padding: 2px 8px;
+    margin-bottom: 4px;
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: #1a3a5a;
+    outline: none;
+  }
+  .sign-val:hover, .sign-val:focus {
+    background: #fff8fa;
+    border-bottom-color: #b03060;
+  }
+  .sign-val:empty:before {
+    content: attr(data-placeholder);
+    color: #aaa;
+    font-size: 12px;
+    font-style: italic;
+  }
+  .sign-label {
+    font-size: 12.5px;
+    color: #444;
+  }
+
+  .action-bar {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 14px;
+  }
+  .btn-main {
+    padding: 8px 13px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+    color: #fff;
+  }
+  .btn-print { background: #b03060; }
+  .btn-report { background: #198754; }
+  .btn-toggle { background: #2c3e50; }
+  .btn-reset { background: #6c757d; }
+
+  /* All Workers Monthly Salary Sheet View */
+  .report-section {
+    display: none;
+  }
+  .report-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    background: #f8f9fa;
+    padding: 8px 10px;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    margin-bottom: 10px;
+  }
+  .report-title {
+    font-size: 15px;
+    font-weight: bold;
+    color: #2c3e50;
+  }
+  .report-table-wrap {
+    overflow-x: auto;
+    border: 1px solid #333;
+  }
+  table.rep-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+    font-size: 12.5px;
+  }
+  table.rep-table th, table.rep-table td {
+    border: 1px solid #888;
+    padding: 6px 5px;
+    text-align: center;
+  }
+  table.rep-table th {
+    background: #2c3e50;
+    color: #fff;
+    font-weight: 600;
+  }
+  table.rep-table td.text-left {
+    text-align: left;
+    font-weight: 600;
+  }
+  table.rep-table tfoot td {
+    background: #fff8fa;
+    font-weight: bold;
+    border-top: 2px solid #333;
+    font-size: 13px;
+  }
+
+  /* Single Page A4 Print Optimization */
+  @page {
+    size: A4 portrait;
+    margin: 7mm;
+  }
+  @media print {
+    body { background: #fff; padding: 0; margin: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .card {
+      border: 1.5px solid #000;
+      box-shadow: none;
+      max-width: 100%;
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 0;
+    }
+    .watermark {
+      width: 290px;
+      height: 290px;
+      font-size: 98px;
+      border-color: rgba(176, 48, 96, 0.11);
+      color: rgba(176, 48, 96, 0.11);
+    }
+    .header-top-bar, .top-controls, .action-bar, .no-print { display: none !important; }
+    .editable-field, .sign-val { border-color: transparent !important; background: transparent !important; }
+    .editable-field:empty:before, .sign-val:empty:before { content: ""; }
+    .header-box { padding-bottom: 4px; margin-bottom: 6px; }
+    h1.company-name { font-size: 19px; }
+    .addr { font-size: 11px; margin-top: 1px; }
+    .info-grid { margin-bottom: 6px; font-size: 11.5px; }
+    .info-item { padding: 3px 8px; }
+    .table-wrapper {
+      max-height: none !important;
+      overflow: visible !important;
+      border: 1px solid #000;
+    }
+    table.att-table { min-width: 100%; }
+    table.att-table th, table.att-table td {
+      padding: 2px 4px;
+      font-size: 11px;
+      line-height: 1.15;
+      border: 1px solid #555;
+    }
+    table.att-table thead th {
+      padding: 4px 4px;
+      background: #2c3e50 !important;
+      color: #fff !important;
+      position: static;
+    }
+    table.att-table th:first-child, table.att-table td:first-child { position: static; }
+    select.st { appearance: none; -webkit-appearance: none; font-size: 11.5px; }
+    input.num-input { font-size: 11px; }
+    .summary-section { margin-top: 6px; }
+    .total-box, .calc-box { padding: 3px 4px; font-size: 10.5px; }
+    .total-box span, .calc-box span { font-size: 13.5px; margin-top: 1px; }
+    .sign-row { margin-top: 16px; font-size: 11.5px; }
+    .sign-val { min-height: 18px; font-size: 13px; }
+    table.rep-table { min-width: 100%; font-size: 11px; }
+    table.rep-table th { background: #2c3e50 !important; color: #fff !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <!-- Dynamic Watermark Logo -->
+  <div class="watermark" id="watermarkLogo">LOGO</div>
+
+  <!-- Editable Company Header -->
+  <div class="header-box">
+    <div class="header-top-bar">
+      <div class="backup-group">
+        <button class="btn-top-util btn-export" onclick="exportBackup()" title="सारा डेटा बैकअप फाइल के रूप में डाउनलोड करें">💾 Backup (Export)</button>
+        <button class="btn-top-util btn-import" onclick="document.getElementById('importFile').click()" title="पुरानी बैकअप फाइल से डेटा वापस लाएं">📂 Restore (Import)</button>
+        <input type="file" id="importFile" accept=".json" style="display:none" onchange="importBackup(event)">
+      </div>
+      <button class="btn-top-util" id="toggleTopBtn" onclick="toggleTopPanel()">🔼 Hide Top Panel</button>
+    </div>
+    <h1 class="company-name editable-field" id="companyName" contenteditable="true" data-placeholder="कंपनी का नाम लिखें (Click to edit)" oninput="updateCompany()"></h1>
+    <div class="addr editable-field" id="companyAddr" contenteditable="true" data-placeholder="कंपनी का पता लिखें (Click to edit)" oninput="saveCompany()"></div>
+  </div>
+
+  <!-- VIEW 1: INDIVIDUAL WORKER CARD -->
+  <div id="individualView">
+    <!-- Top Controls -->
+    <div class="top-controls" id="topControlsPanel">
+      <div class="control-row">
+        <div class="control-group" style="flex: 2 1 240px;">
+          <label>Select Worker (वर्कर चुनें)</label>
+          <select id="workerSelect" onchange="switchWorker()"></select>
+          <div class="worker-actions">
+            <button class="btn-sm btn-add" onclick="addWorker()">+ Add Worker</button>
+            <button class="btn-sm btn-edit" onclick="editWorker()">Edit</button>
+            <button class="btn-sm btn-del" onclick="deleteWorker()">Delete</button>
+          </div>
+        </div>
+        <div class="control-group">
+          <label>Month (महीना)</label>
+          <input type="month" id="monthInput" onchange="switchMonth()">
+        </div>
+        <div class="control-group">
+          <label>Rate / Day (₹)</label>
+          <input type="number" id="rateInput" placeholder="0" oninput="calc()">
+        </div>
+        <div class="control-group">
+          <label>All Time Rate / Hr (₹)</label>
+          <input type="number" id="otRateInput" placeholder="Auto (Rate÷8)" oninput="calc()">
+        </div>
+      </div>
+      <div class="control-row">
+        <span class="save-badge" id="saveStatus">✓ Auto-saved</span>
+      </div>
+    </div>
+
+    <!-- Single Clean Worker Info Box with Address -->
+    <div class="info-grid">
+      <div class="info-item">
+        <span class="info-label">Worker Name:</span>
+        <span class="info-val" id="dispName">-</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">Card No. / ID:</span>
+        <span class="info-val" id="dispCard">-</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">Address (पता):</span>
+        <span class="info-val" id="dispAddr">-</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">Month & Year:</span>
+        <span class="info-val" id="dispMonth">-</span>
+      </div>
+    </div>
+
+    <!-- Scrollable Table with Frozen Date & Header -->
+    <div class="table-wrapper">
+      <table class="att-table">
+        <thead>
+          <tr>
+            <th style="width: 14%;">Date</th>
+            <th style="width: 22%;">Present / Absent</th>
+            <th style="width: 20%;">All Time (Hrs)</th>
+            <th style="width: 22%;">उपादेयता (₹)</th>
+            <th style="width: 22%;">Signature</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+
+    <!-- Hideable Calculation & Salary Summary Section -->
+    <div class="summary-section" id="calcSection">
+      <div class="total-grid">
+        <div class="total-box">Total Present (P)<span class="green" id="tP">0</span></div>
+        <div class="total-box">Half Day (½)<span class="gold" id="tH">0</span></div>
+        <div class="total-box">Absent (A)<span class="red" id="tA">0</span></div>
+        <div class="total-box">Total All Time<span class="blue" id="tT">0</span></div>
+      </div>
+      <div class="calc-grid">
+        <div class="calc-box">Effective Days<span id="tEff">0</span></div>
+        <div class="calc-box">Day + All Time Pay<span class="blue" id="tGross">₹ 0</span></div>
+        <div class="calc-box">कुल उपादेयता (-)<span class="red" id="tUpad">₹ 0</span></div>
+        <div class="calc-box">Net Salary (कुल वेतन)<span class="purple" id="tSalary">₹ 0</span></div>
+      </div>
+    </div>
+
+    <!-- Editable Signatures -->
+    <div class="sign-row">
+      <div class="sign-block">
+        <div class="sign-val" id="workerSign" contenteditable="true" data-placeholder="Click to sign" oninput="saveCurrentRecord()"></div>
+        <div class="sign-label editable-field" id="workerSignLabel" contenteditable="true" oninput="saveCompany()">Worker Signature</div>
+      </div>
+      <div class="sign-block">
+        <div class="sign-val" id="authSign" contenteditable="true" data-placeholder="Click to sign" oninput="saveCompany()"></div>
+        <div class="sign-label editable-field" id="authSignLabel" contenteditable="true" oninput="saveCompany()">Authorized Signature</div>
+      </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="action-bar">
+      <button class="btn-main btn-print" onclick="window.print()">🖨️ Print / 1-Page PDF</button>
+      <button class="btn-main btn-report" onclick="openMonthlyReport()">📊 All Workers Report</button>
+      <button class="btn-main btn-toggle" id="toggleCalcBtn" onclick="toggleCalc()">👁️ Hide Calculation</button>
+      <button class="btn-main btn-reset" onclick="resetCurrentMonth()">Reset Month Data</button>
+    </div>
+  </div>
+
+  <!-- VIEW 2: ALL WORKERS MONTHLY SALARY SHEET -->
+  <div id="reportView" class="report-section">
+    <div class="report-header">
+      <div>
+        <div class="report-title">📊 सभी वर्कर्स की मासिक सैलरी शीट (Monthly Salary Sheet)</div>
+        <div style="font-size: 13px; color: #555; margin-top: 2px;">महीना: <strong id="repMonthTitle">-</strong></div>
+      </div>
+      <div class="no-print" style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap;">
+        <input type="month" id="repMonthPicker" onchange="changeReportMonth()" style="padding: 5px 8px; border: 1px solid #ccc; border-radius: 5px;">
+        <button class="btn-main btn-print" style="padding: 6px 12px;" onclick="window.print()">🖨️ Print / PDF</button>
+        <button class="btn-main btn-toggle" style="padding: 6px 12px;" onclick="closeMonthlyReport()">⬅️ Back to Card</button>
+      </div>
+    </div>
+
+    <div class="report-table-wrap">
+      <table class="rep-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Worker Name</th>
+            <th>ID</th>
+            <th>Rate/Day</th>
+            <th>P</th>
+            <th>½</th>
+            <th>A</th>
+            <th>Eff. Days</th>
+            <th>All Time</th>
+            <th>Gross Pay</th>
+            <th>उपादेयता (-)</th>
+            <th>Net Salary</th>
+            <th>Signature</th>
+          </tr>
+        </thead>
+        <tbody id="reportRows"></tbody>
+        <tfoot id="reportFooter"></tfoot>
+      </table>
+    </div>
+
+    <div class="sign-row" style="margin-top: 28px;">
+      <div class="sign-block">
+        <div class="sign-val" contenteditable="true" data-placeholder="Click to sign"></div>
+        <div class="sign-label">Prepared By</div>
+      </div>
+      <div class="sign-block">
+        <div class="sign-val" id="repAuthSign" contenteditable="true" data-placeholder="Click to sign"></div>
+        <div class="sign-label">Authorized Signature</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const STORAGE_KEY = 'vp_attendance_v5';
+
+let appState = {
+  company: {
+    name: '',
+    addr: '',
+    authSign: '',
+    workerSignLabel: 'Worker Signature',
+    authSignLabel: 'Authorized Signature'
+  },
+  workers: [
+    { id: 'w1', name: '', card: '', address: '' }
+  ],
+  selectedWorkerId: 'w1',
+  selectedMonth: '2026-12',
+  topHidden: false,
+  calcHidden: false,
+  records: {}
+};
+
+function loadState() {
+  const raw = localStorage.getItem(STORAGE_KEY);
+  if (raw) {
+    try {
+      const parsed = JSON.parse(raw);
+      appState = { ...appState, ...parsed };
+      if (!appState.company) {
+        appState.company = { name: '', addr: '', authSign: '', workerSignLabel: 'Worker Signature', authSignLabel: 'Authorized Signature' };
+      }
+      if (!appState.workers || appState.workers.length === 0) {
+        appState.workers = [{ id: 'w1', name: '', card: '', address: '' }];
+        appState.selectedWorkerId = 'w1';
+      }
+    } catch (e) {
+      console.error('Error loading saved data', e);
+    }
+  }
+}
+
+function persistState() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+  const badge = document.getElementById('saveStatus');
+  if (badge) {
+    const now = new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+    badge.innerText = `✓ Auto-saved (${now})`;
+  }
+}
+
+/* ==================== BACKUP & RESTORE ==================== */
+function exportBackup() {
+  persistState();
+  const dataStr = JSON.stringify(appState, null, 2);
+  const blob = new Blob([dataStr], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  const compSlug = (appState.company.name || 'Attendance').trim().replace(/\s+/g, '_');
+  const dateStr = new Date().toISOString().slice(0, 10);
+  a.href = url;
+  a.download = `${compSlug}_Backup_${dateStr}.json`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+function importBackup(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    try {
+      const imported = JSON.parse(e.target.result);
+      if (imported && typeof imported === 'object' && Array.isArray(imported.workers)) {
+        if (confirm('क्या आप इस बैकअप फ़ाइल का डेटा लोड करना चाहते हैं? इससे वर्तमान डेटा अपडेट हो जाएगा।')) {
+          appState = { ...appState, ...imported };
+          persistState();
+          renderCompany();
+          renderWorkerDropdown();
+          applyTopVisibility();
+          applyCalcVisibility();
+          loadCurrentRecord();
+          if (document.getElementById('reportView').style.display === 'block') {
+            renderMonthlyReport(appState.selectedMonth);
+          }
+          alert('✓ बैकअप डेटा सफलतापूर्वक रीस्टोर हो गया है!');
+        }
+      } else {
+        alert('यह सही बैकअप फ़ाइल नहीं है। कृपया सही .json फ़ाइल चुनें।');
+      }
+    } catch (err) {
+      alert('फ़ाइल पढ़ने में त्रुटि हुई। कृपया सही बैकअप फ़ाइल चुनें।');
+    }
+    event.target.value = '';
+  };
+  reader.readAsText(file);
+}
+
+/* ==================== COMPANY & WATERMARK ==================== */
+function getLogoInitials(name) {
+  if (!name || !name.trim()) return 'LOGO';
+  const words = name.trim().split(/\s+/).filter(Boolean);
+  if (words.length === 1) {
+    return words[0].substring(0, 3).toUpperCase();
+  }
+  return words.slice(0, 3).map(w => w[0]).join('').toUpperCase();
+}
+
+function updateWatermark() {
+  const name = document.getElementById('companyName').innerText.trim();
+  document.getElementById('watermarkLogo').innerText = getLogoInitials(name);
+}
+function updateCompany() {
+  updateWatermark();
+  saveCompany();
+}
+
+function saveCompany() {
+  appState.company.name = document.getElementById('companyName').innerText.trim();
+  appState.company.addr = document.getElementById('companyAddr').innerText.trim();
+  appState.company.authSign = document.getElementById('authSign').innerText.trim();
+  appState.company.workerSignLabel = document.getElementById('workerSignLabel').innerText.trim() || 'Worker Signature';
+  appState.company.authSignLabel = document.getElementById('authSignLabel').innerText.trim() || 'Authorized Signature';
+  persistState();
+}
+
+function renderCompany() {
+  document.getElementById('companyName').innerText = appState.company.name || '';
+  document.getElementById('companyAddr').innerText = appState.company.addr || '';
+  document.getElementById('authSign').innerText = appState.company.authSign || '';
+  document.getElementById('workerSignLabel').innerText = appState.company.workerSignLabel || 'Worker Signature';
+  document.getElementById('authSignLabel').innerText = appState.company.authSignLabel || 'Authorized Signature';
+  updateWatermark();
+}
+
+function toggleTopPanel() {
+  appState.topHidden = !appState.topHidden;
+  applyTopVisibility();
+  persistState();
+}
+
+function applyTopVisibility() {
+  const panel = document.getElementById('topControlsPanel');
+  const btn = document.getElementById('toggleTopBtn');
+  if (appState.topHidden) {
+    panel.classList.add('hidden');
+    btn.innerText = '🔽 Show Top Panel';
+  } else {
+    panel.classList.remove('hidden');
+    btn.innerText = '🔼 Hide Top Panel';
+  }
+}
+
+/* ==================== WORKER MANAGEMENT ==================== */
+function renderWorkerDropdown() {
+  const sel = document.getElementById('workerSelect');
+  sel.innerHTML = '';
+  appState.workers.forEach((w, index) => {
+    const opt = document.createElement('option');
+    opt.value = w.id;
+    const displayName = w.name ? w.name : `Worker ${index + 1} (Blank)`;
+    const displayCard = w.card ? ` (ID: ${w.card})` : '';
+    opt.textContent = `${displayName}${displayCard}`;
+    if (w.id === appState.selectedWorkerId) opt.selected = true;
+    sel.appendChild(opt);
+  });
+}
+
+function getCurrentWorker() {
+  return appState.workers.find(w => w.id === appState.selectedWorkerId) || appState.workers[0];
+}
+
+function getRecordKey(workerId = appState.selectedWorkerId, month = appState.selectedMonth) {
+  return `${workerId}_${month}`;
+}
+
+function addWorker() {
+  const name = prompt('वर्कर का नाम दर्ज करें (Worker Name - खाली छोड़ सकते हैं):', '');
+  if (name === null) return;
+  const card = prompt('Card No. / ID दर्ज करें:', '');
+  if (card === null) return;
+  const address = prompt('वर्कर का पता दर्ज करें (Worker Address):', '');
+  if (address === null) return;
+
+  const newId = 'w_' + Date.now();
+  appState.workers.push({
+    id: newId,
+    name: name.trim(),
+    card: card.trim(),
+    address: address.trim()
+  });
+  appState.selectedWorkerId = newId;
+  renderWorkerDropdown();
+  loadCurrentRecord();
+  persistState();
+}
+
+function editWorker() {
+  const w = getCurrentWorker();
+  if (!w) return;
+  const name = prompt('वर्कर का नाम बदलें (Worker Name):', w.name || '');
+  if (name === null) return;
+  const card = prompt('Card No. / ID बदलें:', w.card || '');
+  if (card === null) return;
+  const address = prompt('वर्कर का पता बदलें (Worker Address):', w.address || '');
+  if (address === null) return;
+
+  w.name = name.trim();
+  w.card = card.trim();
+  w.address = address.trim();
+  renderWorkerDropdown();
+  updateHeaderInfo();
+  persistState();
+}
+
+function deleteWorker() {
+  if (appState.workers.length <= 1) {
+    alert('कम से कम एक वर्कर होना आवश्यक है। आप Edit बटन से विवरण बदल सकते हैं।');
+    return;
+  }
+  const w = getCurrentWorker();
+  if (confirm(`क्या आप इस वर्कर का रिकॉर्ड हटाना चाहते हैं?`)) {
+    appState.workers = appState.workers.filter(item => item.id !== w.id);
+    appState.selectedWorkerId = appState.workers[0].id;
+    renderWorkerDropdown();
+    loadCurrentRecord();
+    persistState();
+  }
+}
+
+function switchWorker() {
+  appState.selectedWorkerId = document.getElementById('workerSelect').value;
+  loadCurrentRecord();
+  persistState();
+}
+
+function switchMonth() {
+  appState.selectedMonth = document.getElementById('monthInput').value;
+  loadCurrentRecord();
+  persistState();
+}
+
+function updateHeaderInfo() {
+  const w = getCurrentWorker();
+  document.getElementById('dispName').innerText = w && w.name ? w.name : '______________________';
+  document.getElementById('dispCard').innerText = w && w.card ? w.card : '________';
+  document.getElementById('dispAddr').innerText = w && w.address ? w.address : '______________________';
+
+  const m = appState.selectedMonth;
+  if (m) {
+    const dt = new Date(m + '-02');
+    document.getElementById('dispMonth').innerText = dt.toLocaleString('en-IN', { month: 'long', year: 'numeric' });
+  } else {
+    document.getElementById('dispMonth').innerText = '-';
+  }
+}
+
+/* ==================== ATTENDANCE TABLE & CALCULATIONS ==================== */
+function buildRows(daysInMonth) {
+  const tbody = document.getElementById('rows');
+  tbody.innerHTML = '';
+  for (let d = 1; d <= daysInMonth; d++) {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td>${String(d).padStart(2, '0')}</td>
+      <td>
+        <select class="st" onchange="calc()">
+          <option value=""></option>
+          <option value="P">P</option>
+          <option value="A">A</option>
+          <option value="½">½</option>
+        </select>
+      </td>
+      <td><input class="num-input alltime" type="number" step="0.5" placeholder="-" oninput="calc()"></td>
+      <td><input class="num-input upad" type="number" step="1" placeholder="-" oninput="calc()"></td>
+      <td><input class="num-input sign-cell" type="text" oninput="saveCurrentRecord()"></td>
+    `;
+    tbody.appendChild(tr);
+  }
+}
+
+function loadCurrentRecord() {
+  document.getElementById('monthInput').value = appState.selectedMonth;
+  updateHeaderInfo();
+
+  let daysInMonth = 31;
+  if (appState.selectedMonth) {
+    const [year, month] = appState.selectedMonth.split('-').map(Number);
+    daysInMonth = new Date(year, month, 0).getDate();
+  }
+
+  buildRows(daysInMonth);
+
+  const key = getRecordKey();
+  const rec = appState.records[key] || { rate: '', otRate: '', workerSign: '', rows: [] };
+
+  document.getElementById('rateInput').value = rec.rate !== undefined ? rec.rate : '';
+  document.getElementById('otRateInput').value = rec.otRate !== undefined ? rec.otRate : '';
+  document.getElementById('workerSign').innerText = rec.workerSign || '';
+
+  const sts = document.querySelectorAll('.st');
+  const alltimes = document.querySelectorAll('.alltime');
+  const upads = document.querySelectorAll('.upad');
+  const signs = document.querySelectorAll('.sign-cell');
+
+  if (rec.rows && rec.rows.length > 0) {
+    rec.rows.forEach((r, idx) => {
+      if (sts[idx]) sts[idx].value = r.st || '';
+      if (alltimes[idx]) alltimes[idx].value = r.at || '';
+      if (upads[idx]) upads[idx].value = r.upad || '';
+      if (signs[idx]) signs[idx].value = r.sign || '';
+    });
+  }
+
+  calc(false);
+}
+
+function saveCurrentRecord() {
+  const key = getRecordKey();
+  const sts = Array.from(document.querySelectorAll('.st'));
+  const alltimes = Array.from(document.querySelectorAll('.alltime'));
+  const upads = Array.from(document.querySelectorAll('.upad'));
+  const signs = Array.from(document.querySelectorAll('.sign-cell'));
+
+  const rowsData = sts.map((s, idx) => ({
+    st: s.value,
+    at: alltimes[idx] ? alltimes[idx].value : '',
+    upad: upads[idx] ? upads[idx].value : '',
+    sign: signs[idx] ? signs[idx].value : ''
+  }));
+
+  appState.records[key] = {
+    rate: document.getElementById('rateInput').value,
+    otRate: document.getElementById('otRateInput').value,
+    workerSign: document.getElementById('workerSign').innerText.trim(),
+    rows: rowsData
+  };
+
+  persistState();
+}
+
+function calc(shouldSave = true) {
+  let p = 0, h = 0, a = 0, totalHours = 0, totalUpad = 0;
+
+  document.querySelectorAll('.st').forEach(s => {
+    if (s.value === 'P') p++;
+    else if (s.value === '½') h++;
+    else if (s.value === 'A') a++;
+
+    s.style.color = s.value === 'P' ? '#177a2e' : s.value === 'A' ? '#c00' : s.value === '½' ? '#8a6d00' : '#000';
+  });
+
+  document.querySelectorAll('.alltime').forEach(i => {
+    totalHours += Number(i.value || 0);
+  });
+
+  document.querySelectorAll('.upad').forEach(u => {
+    totalUpad += Number(u.value || 0);
+  });
+
+  const effDays = p + (h * 0.5);
+  const dayRate = Number(document.getElementById('rateInput').value || 0);
+  const customOtRate = document.getElementById('otRateInput').value;
+  const otRate = customOtRate !== '' ? Number(customOtRate) : (dayRate / 8);
+
+  const grossSalary = (effDays * dayRate) + (totalHours * otRate);
+  const netSalary = grossSalary - totalUpad;
+
+  document.getElementById('tP').innerText = p;
+  document.getElementById('tH').innerText = h;
+  document.getElementById('tA').innerText = a;
+  document.getElementById('tT').innerText = totalHours;
+  document.getElementById('tEff').innerText = effDays;
+  document.getElementById('tGross').innerText = '₹ ' + Math.round(grossSalary).toLocaleString('en-IN');
+  document.getElementById('tUpad').innerText = '₹ ' + Math.round(totalUpad).toLocaleString('en-IN');
+  document.getElementById('tSalary').innerText = '₹ ' + Math.round(netSalary).toLocaleString('en-IN');
+
+  if (shouldSave) {
+    saveCurrentRecord();
+  }
+}
+
+function toggleCalc() {
+  appState.calcHidden = !appState.calcHidden;
+  applyCalcVisibility();
+  persistState();
+}
+
+function applyCalcVisibility() {
+  const sec = document.getElementById('calcSection');
+  const btn = document.getElementById('toggleCalcBtn');
+  if (appState.calcHidden) {
+    sec.classList.add('hidden');
+    btn.innerText = '👁️ Show Calculation';
+  } else {
+    sec.classList.remove('hidden');
+    btn.innerText = '👁️ Hide Calculation';
+  }
+}
+
+function resetCurrentMonth() {
+  if (confirm('क्या आप इस वर्कर के इस महीने का डेटा साफ़ करना चाहते हैं?')) {
+    document.querySelectorAll('.st, .alltime, .upad, .sign-cell').forEach(el => el.value = '');
+    document.getElementById('workerSign').innerText = '';
+    calc(true);
+  }
+}
+
+/* ==================== ALL WORKERS MONTHLY SALARY SHEET ==================== */
+function openMonthlyReport() {
+  saveCurrentRecord();
+  document.getElementById('individualView').style.display = 'none';
+  document.getElementById('reportView').style.display = 'block';
+  document.getElementById('repMonthPicker').value = appState.selectedMonth;
+  document.getElementById('repAuthSign').innerText = appState.company.authSign || '';
+  renderMonthlyReport(appState.selectedMonth);
+}
+
+function closeMonthlyReport() {
+  document.getElementById('reportView').style.display = 'none';
+  document.getElementById('individualView').style.display = 'block';
+  loadCurrentRecord();
+}
+
+function changeReportMonth() {
+  const m = document.getElementById('repMonthPicker').value;
+  if (m) {
+    appState.selectedMonth = m;
+    persistState();
+    renderMonthlyReport(m);
+  }
+}
+
+function renderMonthlyReport(monthStr) {
+  if (monthStr) {
+    const dt = new Date(monthStr + '-02');
+    document.getElementById('repMonthTitle').innerText = dt.toLocaleString('en-IN', { month: 'long', year: 'numeric' });
+  } else {
+    document.getElementById('repMonthTitle').innerText = '-';
+  }
+
+  const tbody = document.getElementById('reportRows');
+  const tfoot = document.getElementById('reportFooter');
+  tbody.innerHTML = '';
+
+  let sumP = 0, sumH = 0, sumA = 0, sumEff = 0, sumHours = 0, sumGross = 0, sumUpad = 0, sumNet = 0;
+
+  appState.workers.forEach((w, idx) => {
+    const key = getRecordKey(w.id, monthStr);
+    const rec = appState.records[key] || { rate: 0, otRate: '', rows: [] };
+
+    let p = 0, h = 0, a = 0, hours = 0, upad = 0;
+    if (Array.isArray(rec.rows)) {
+      rec.rows.forEach(r => {
+        if (r.st === 'P') p++;
+        else if (r.st === '½') h++;
+        else if (r.st === 'A') a++;
+        hours += Number(r.at || 0);
+        upad += Number(r.upad || 0);
+      });
+    }
+
+    const eff = p + (h * 0.5);
+    const rate = Number(rec.rate || 0);
+    const otRate = (rec.otRate !== '' && rec.otRate !== undefined) ? Number(rec.otRate) : (rate / 8);
+    const gross = Math.round((eff * rate) + (hours * otRate));
+    const net = Math.round(gross - upad);
+
+    sumP += p;
+    sumH += h;
+    sumA += a;
+    sumEff += eff;
+    sumHours += hours;
+    sumGross += gross;
+    sumUpad += upad;
+    sumNet += net;
+
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td>${idx + 1}</td>
+      <td class="text-left">${w.name || `Worker ${idx + 1}`}</td>
+      <td>${w.card || '-'}</td>
+      <td>₹${rate}</td>
+      <td class="green"><b>${p}</b></td>
+      <td class="gold"><b>${h}</b></td>
+      <td class="red"><b>${a}</b></td>
+      <td><b>${eff}</b></td>
+      <td class="blue">${hours}</td>
+      <td>₹${gross.toLocaleString('en-IN')}</td>
+      <td class="red">₹${Math.round(upad).toLocaleString('en-IN')}</td>
+      <td class="purple"><b>₹${net.toLocaleString('en-IN')}</b></td>
+      <td style="font-family: Georgia, serif; font-style: italic;">${rec.workerSign || ''}</td>
+    `;
+    tbody.appendChild(tr);
+  });
+
+  tfoot.innerHTML = `
+    <tr>
+      <td colspan="4" style="text-align: right;">कुल योग (Grand Total):</td>
+      <td class="green">${sumP}</td>
+      <td class="gold">${sumH}</td>
+      <td class="red">${sumA}</td>
+      <td>${sumEff}</td>
+      <td class="blue">${sumHours}</td>
+      <td>₹${sumGross.toLocaleString('en-IN')}</td>
+      <td class="red">₹${Math.round(sumUpad).toLocaleString('en-IN')}</td>
+      <td class="purple">₹${sumNet.toLocaleString('en-IN')}</td>
+      <td>-</td>
+    </tr>
+  `;
+}
+// Initialize
+loadState();
+renderCompany();
+renderWorkerDropdown();
+applyTopVisibility();
+applyCalcVisibility();
+loadCurrentRecord();
+</script>
+</body>
+</html>

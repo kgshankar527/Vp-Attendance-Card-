@@ -4,7 +4,7 @@
 ### **स्मार्ट ऑफ़लाइन वर्कर अटेंडेंस, ओवरटाइम और पेरोल मैनेजमेंट सिस्टम**
 
 [![Author](https://img.shields.io/badge/Author-Gauri%20Shankar%20Katara-blue)](#)
-[![Date](https://shields.io)](#)
+[![Date](https://img.shields.io/badge/Date-2026--10--06-brightgreen)](#)
 [![Language](https://img.shields.io/badge/Language-HTML%20%7C%20CSS%20%7C%20JavaScript-orange)](#)
 [![Status](https://shields.io)](#)
 

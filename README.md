@@ -1,183 +1,207 @@
-<!-- GitHub Pages Badge -->
-<a href="https://kgshankar527.github.io/Vp-Attendance-Card-/">
-  <img src="https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-222222?style=flat-square&logo=github" alt="Hosted on GitHub Pages">
-</a>
-
-<!-- Mobile Friendly / Responsive Badge -->
-<a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003738.jpg">
-  <img src="https://img.shields.io/badge/UI-Mobile%20Friendly-success?style=flat-square" alt="UI Mobile Friendly — View screenshot">
-</a>
-
-<!-- Web App / Android Wrapper Ready Badge -->
-<a href="https://kgshankar527.github.io/Vp-Attendance-Card-/">
-  <img src="https://img.shields.io/badge/Platform-Web%20%26%20Android%20APK-brightgreen?style=flat-square" alt="Platform Web & Android APK">
-</a>
 <div align="center">
 
-# 📋 Attendance Card & Monthly Salary Sheet
-### **स्मार्ट ऑफ़लाइन वर्कर अटेंडेंस, ओवरटाइम और पेरोल मैनेजमेंट सिस्टम**
+# 📋 VP Attendance Card & Salary Sheet
+
+### स्मार्ट ऑफ़लाइन अटेंडेंस, ओवरटाइम और मासिक पेरोल मैनेजमेंट
+
+**छोटे व्यवसायों, दुकानों, फ़ैक्ट्रियों और टीमों के लिए — बिना सर्वर, लॉगिन या किसी जटिल सेटअप के।**
+
 <p>
-  <a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/index.html">
-    <img src="https://img.shields.io/badge/Language-HTML%20%7C%20CSS%20%7C%20JavaScript-orange" alt="Language — View HTML code">
-  </a>
-  <br>
-  <a href="https://github.com/kgshankar527">
-    <img src="https://img.shields.io/badge/Author-Gauri%20Shankar%20Katara-blue" alt="Author — GitHub profile">
-  </a>
-  <br>
-  <img src="https://img.shields.io/badge/Date-2026--10--06-brightgreen" alt="Date">
-  <br>
-  <a href="https://kgshankar527.github.io/Vp-Attendance-Card-/">
-    <img src="https://img.shields.io/badge/Status-Active-purple" alt="Status — Open project">
-  </a>
+  <a href="https://kgshankar527.github.io/Vp-Attendance-Card-/"><strong>🌐 Live Demo</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/index.html"><strong>📄 ऐप का कोड</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#screenshots"><strong>📸 स्क्रीनशॉट देखें</strong></a>
 </p>
-<!-- Domain / Use Case Badge -->
-<a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003738.jpg">
-  <img src="https://img.shields.io/badge/Use%20Case-Workplace%20Attendance-blueviolet?style=flat-square" alt="Use Case Workplace Attendance — View screenshot">
+
+<a href="https://kgshankar527.github.io/Vp-Attendance-Card-/">
+  <img src="https://img.shields.io/badge/🌐_Live_Demo-Open_App-6C3CE9?style=for-the-badge" alt="Open live demo">
 </a>
-
-<!-- Version Badge -->
-<img src="https://img.shields.io/badge/Version-v1.0-informational?style=flat-square" alt="Version v1.0">
-*एक हल्का, तेज़ और बिना इंटरनेट चलने वाला सिंगल-फ़ाइल वेब एप्लिकेशन—जिसे विशेष रूप से छोटे व्यवसायों, फ़ैक्ट्रियों, ठेकेदारों और दुकानों के वर्कर्स की दैनिक उपस्थिति, ओवरटाइम (All Time), एडवांस (उपादेयता) और मासिक सैलरी का सटीक हिसाब रखने के लिए डिज़ाइन किया गया है।*
-
-[📸 स्क्रीनशॉट्स](#-स्क्रीनशॉट्स-screenshots) • [✨ मुख्य विशेषताएँ](#-मुख्य-विशेषताएँ-key-features) • [🧮 सैलरी फ़ॉर्मूला](#-सैलरी-कैलकुलेशन-फ़ॉर्मूला-calculation-logic) • [📖 उपयोग गाइड](#-उपयोग-कैसे-करें-quick-start-guide)
-<!-- PDF Report Badge -->
+<a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003738.jpg">
+  <img src="https://img.shields.io/badge/UI-Mobile_Friendly-159957?style=for-the-badge" alt="Mobile-friendly UI — view screenshot">
+</a>
 <a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003811.jpg">
-  <img src="https://img.shields.io/badge/Export-PDF%20Report-red?style=flat-square" alt="Export PDF Report — View report screenshot">
+  <img src="https://img.shields.io/badge/Reports-Monthly_%26_PDF-E34F26?style=for-the-badge" alt="Monthly report screenshot">
 </a>
-
-<!-- JSON Backup & Restore Badge -->
 <a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003738.jpg">
-  <img src="https://img.shields.io/badge/Backup-JSON%20Save%20%26%20Restore-teal?style=flat-square" alt="Backup JSON Save & Restore — View screenshot">
+  <img src="https://img.shields.io/badge/Backup-JSON_Save_%26_Restore-008C8C?style=for-the-badge" alt="JSON backup and restore screenshot">
+</a>
+<br>
+<a href="https://github.com/kgshankar527/Vp-Attendance-Card-/">
+  <img src="https://img.shields.io/badge/Tech-HTML5%20%7C%20CSS3%20%7C%20JavaScript-EA580C?style=flat-square&logo=html5&logoColor=white" alt="HTML, CSS and JavaScript">
+</a>
+<a href="https://github.com/kgshankar527/Vp-Attendance-Card-/">
+  <img src="https://img.shields.io/badge/Storage-Browser_LocalStorage-64748B?style=flat-square" alt="Browser local storage">
+</a>
+<a href="https://github.com/kgshankar527/Vp-Attendance-Card-/">
+  <img src="https://img.shields.io/badge/Mode-Offline_Ready-16A34A?style=flat-square" alt="Offline ready">
+</a>
+<a href="https://github.com/kgshankar527/Vp-Attendance-Card-/stargazers">
+  <img src="https://img.shields.io/github/stars/kgshankar527/Vp-Attendance-Card-?style=flat-square&color=F4B400&label=Stars" alt="GitHub stars">
+</a>
+<a href="https://github.com/kgshankar527/Vp-Attendance-Card-/issues">
+  <img src="https://img.shields.io/github/issues/kgshankar527/Vp-Attendance-Card-?style=flat-square&color=EF4444&label=Issues" alt="GitHub issues">
 </a>
 
-<!-- Local Storage / Offline Ready Badge -->
-<img src="https://img.shields.io/badge/Storage-LocalStorage%20%7C%20Offline-lightgrey?style=flat-square" alt="Storage LocalStorage Offline">
+**Language / भाषा:** हिन्दी + English &nbsp;|&nbsp; **App:** Single-file web application &nbsp;|&nbsp; **Use case:** Workplace attendance & payroll
 
 </div>
 
 ---
 
-## 🎯 परिचय (Overview)
+## 📑 Contents
 
-> **क्यों खास है?** पारंपरिक कागज़ी रजिस्टर में हाज़िरी जोड़ने, ओवरटाइम के घंटे गिनने और एडवांस (उपादेयता) घटाने में अक्सर गलतियाँ होती हैं और समय भी बहुत लगता है। **Attendance Card & Monthly Salary Sheet** इस पूरी प्रक्रिया को डिजिटल और स्वचालित (Automated) बनाता है—वह भी **बिना किसी सर्वर, इंटरनेट या लॉगिन** के।
-
----
-
-## ✨ मुख्य विशेषताएँ (Key Features)
-
-| फ़ीचर (Feature) | विवरण (Description) |
-| :--- | :--- |
-| 🏢 **एडिटेबल ब्रांडिंग व डायनेमिक लोगो** | कंपनी का नाम और पता सीधे कार्ड पर क्लिक करके बदलें। कंपनी के नाम के शुरुआती अक्षरों से बैकग्राउंड में **गोल वॉटरमार्क लोगो** अपने आप बन जाता है। |
-| 👷 **मल्टी-वर्कर मैनेजमेंट** | ड्रॉपडाउन से वर्कर चुनें और `+ Add Worker`, `Edit` व `Delete` बटन से कितने भी वर्कर्स (नाम, Card ID और पता सहित) मैनेज करें। |
-| 📅 **स्मार्ट कैलेंडर व फ़्रीज़ टेबल** | चुने गए महीने के अनुसार दिन (28, 29, 30 या 31) अपने आप सेट होते हैं। स्क्रॉल करते समय **Date कॉलम और हेडर** अपनी जगह फ़्रीज़ रहते हैं। |
-| 💰 **ऑटो सैलरी व उपादेयता कैलकुलेशन** | उपस्थिति (`P`, `½`, `A`), ओवरटाइम घंटे और रोज़ाना दी गई **उपादेयता (Advance)** के आधार पर तुरंत **Net Payable Salary** निकलती है। |
-| 📊 **सामूहिक मासिक सैलरी शीट** | एक क्लिक (`All Workers Report`) में सभी वर्कर्स की मासिक रिपोर्ट और **Grand Total** देखें और प्रिंट करें। |
-| 👁️ **क्लीन व्यू (Hide / Show पैनल)** | आवश्यकता न होने पर ऊपर के कंट्रोल पैनल और नीचे के कैलकुलेशन बॉक्स को एक क्लिक में छिपाएं। |
-| ✍️ **एडिटेबल सिग्नेचर** | नीचे दिए गए **Worker Signature** और **Authorized Signature** बॉक्स व लेबल पर क्लिक करके सीधे हस्ताक्षर या नाम लिखें। |
-| 💾 **ऑटो-सेव व JSON बैकअप** | हर एंट्री ब्राउज़र (`localStorage`) में सुरक्षित रहती है। **Backup (Export)** से डेटा फ़ाइल डाउनलोड करें और किसी भी नए फ़ोन/PC पर **Restore (Import)** करें। |
-| 🖨️ **1-पेज A4 PDF प्रिंट** | कंट्रोल बटन अपने आप छिप जाते हैं और पूरा 31 दिनों का कार्ड **एक ही A4 पेज** पर साफ़-सुथरा प्रिंट/PDF सेव होता है। |
+- [परिचय](#परिचय)
+- [मुख्य सुविधाएँ](#मुख्य-सुविधाएँ)
+- [स्क्रीनशॉट](#screenshots)
+- [शुरुआत कैसे करें](#शुरुआत-कैसे-करें)
+- [उपयोग करने का तरीका](#उपयोग-करने-का-तरीका)
+- [सैलरी कैलकुलेशन](#सैलरी-कैलकुलेशन)
+- [डेटा, बैकअप और गोपनीयता](#डेटा-बैकअप-और-गोपनीयता)
+- [प्रोजेक्ट स्ट्रक्चर](#प्रोजेक्ट-स्ट्रक्चर)
+- [टेक्नोलॉजी](#टेक्नोलॉजी)
+- [समस्या या सुझाव](#समस्या-या-सुझाव)
 
 ---
 
-## 🧮 सैलरी कैलकुलेशन फ़ॉर्मूला (Calculation Logic)
+## परिचय
 
-यह सिस्टम पूरी पारदर्शिता के साथ निम्नलिखित फ़ॉर्मूले का उपयोग करता है:
+**VP Attendance Card & Salary Sheet** एक हल्का, browser-based टूल है जो दैनिक कर्मचारी उपस्थिति, ओवरटाइम, अग्रिम भुगतान (उपादेयता) और मासिक वेतन का हिसाब रखने में मदद करता है। एक ही कार्ड से अलग-अलग कर्मचारियों के रिकॉर्ड संभालें, गणना देखें और व्यक्तिगत कार्ड या पूरी टीम की रिपोर्ट प्रिंट/PDF में सेव करें।
 
-* **कुल कार्यदिवस (Effective Days):**
-  `Effective Days = Present (P) + (Half Day × 0.5)`
-* **ओवरटाइम दर (All Time Rate / Hr):**
-  `OT Rate = Custom Hourly Rate` (यदि खाली छोड़ा जाए तो `Rate / Day ÷ 8` अपने आप लागू होता है)
-* **कुल वेतन (Gross Salary):**
-  `Gross Salary = (Effective Days × Rate / Day) + (Total All Time Hrs × OT Rate)`
-* **शुद्ध देय वेतन (Net Payable Salary):**
-  `Net Salary = Gross Salary - कुल उपादेयता (Total Advance)`
+यह ऐप **HTML, CSS और Vanilla JavaScript** से बना एक सिंगल-फ़ाइल वेब ऐप है। इसे Live Demo में खोलें या `index.html` डाउनलोड करके आधुनिक ब्राउज़र में चलाएँ। रोज़मर्रा के उपयोग के लिए इंटरनेट या सर्वर की आवश्यकता नहीं होती; ऐप डेटा इसी ब्राउज़र में रखता है।
 
----
+> **सीधे ऐप खोलें:** [kgshankar527.github.io/Vp-Attendance-Card-/](https://kgshankar527.github.io/Vp-Attendance-Card-/)
 
-## 📸 स्क्रीनशॉट्स (Screenshots)
+## मुख्य सुविधाएँ
 
-### 1️⃣ दैनिक अटेंडेंस कार्ड (Individual Attendance Card)
+| सुविधा | क्या कर सकते हैं |
+| --- | --- |
+| 🏢 **कंपनी कार्ड और ब्रांडिंग** | कंपनी का नाम और पता कार्ड पर सीधे संपादित करें। नाम के शुरुआती अक्षरों से watermark अपने आप बनता है। |
+| 👷 **कई कर्मचारियों का प्रबंधन** | कर्मचारी जोड़ें, चुनें, संपादित करें या हटाएँ; नाम, कार्ड/ID और पता दर्ज करें। |
+| 📅 **महीने के अनुसार उपस्थिति** | महीना चुनें; महीने के दिनों की संख्या अपने आप निर्धारित होती है। प्रत्येक दिन के लिए `P`, `A` या `½` दर्ज करें। |
+| ⏱️ **ओवरटाइम और अग्रिम** | दैनिक overtime घंटे और उपादेयता/अग्रिम राशि जोड़ें। |
+| 🧮 **स्वचालित वेतन सारांश** | उपस्थिति, प्रभावी दिन, कुल overtime, gross और net salary का हिसाब देखें। |
+| 📊 **मासिक टीम रिपोर्ट** | सभी कर्मचारियों की चुने हुए महीने की सैलरी शीट और Grand Total देखें। |
+| 🖨️ **प्रिंट और PDF** | व्यक्तिगत कार्ड या मासिक रिपोर्ट को browser के Print विकल्प से प्रिंट करें या PDF के रूप में सेव करें। कार्ड के लिए A4 print layout शामिल है। |
+| 💾 **ऑटो-सेव और JSON बैकअप** | बदलाव browser `localStorage` में ऑटो-सेव होते हैं। JSON बैकअप export करें और बाद में import करके restore करें। |
+| 👁️ **साफ़-सुथरा दृश्य** | शीर्ष कंट्रोल पैनल और वेतन सारांश को जरूरत के अनुसार hide/show करें। |
+| ✍️ **हस्ताक्षर** | कर्मचारी और अधिकृत हस्ताक्षर/लेबल दर्ज करें; रिपोर्ट में भी हस्ताक्षर स्थान उपलब्ध है। |
+| 📱 **Responsive layout** | मोबाइल और बड़े स्क्रीन पर उपयोग के लिए flexible layout और scrollable tables। |
+
+## Screenshots
+
+स्क्रीनशॉट खोलने के लिए तस्वीर पर क्लिक करें।
+
+### 🧾 दैनिक अटेंडेंस कार्ड और ऐप UI
+
 <div align="center">
   <a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003738.jpg">
-    <img src="screenshots/IMG_20261207_003738.jpg" alt="Attendance Card View" width="85%">
+    <img src="screenshots/IMG_20261207_003738.jpg" alt="VP Attendance Card — mobile-friendly UI and attendance entry" width="88%">
   </a>
+  <br>
+  <sub>कंपनी/कर्मचारी विवरण, दैनिक उपस्थिति, overtime, उपादेयता, JSON backup और restore controls।</sub>
 </div>
-<p align="center"><i>एडिटेबल कंपनी हेडर, ऑटो-वॉटरमार्क लोगो, वर्कर विवरण और दैनिक उपस्थिति व उपादेयता एंट्री।</i></p>
 
-<details>
-<summary><b>📊 2️⃣ सभी वर्कर्स की मासिक सैलरी शीट देखने के लिए क्लिक करें (All Workers Monthly Report)</b></summary>
-<br>
+### 📊 सभी कर्मचारियों की मासिक सैलरी रिपोर्ट
+
 <div align="center">
   <a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003811.jpg">
-    <img src="screenshots/IMG_20261207_003811.jpg" alt="Monthly Salary Report" width="85%">
+    <img src="screenshots/IMG_20261207_003811.jpg" alt="Monthly salary sheet report for all workers" width="88%">
   </a>
+  <br>
+  <sub>एक रिपोर्ट में सभी कर्मचारियों की उपस्थिति, overtime, अग्रिम कटौती और कुल योग।</sub>
 </div>
-<p align="center"><i>एक ही क्लिक में सभी वर्कर्स की मासिक उपस्थिति, ओवरटाइम, उपादेयता कटौती और Grand Total की रिपोर्ट।</i></p>
-</details>
 
-<details>
-<summary><b>🖨️ 3️⃣ 1-पेज A4 PDF प्रिंट लेआउट देखने के लिए क्लिक करें (Single-Page PDF Print View)</b></summary>
-<br>
+### 🖨️ A4 कार्ड प्रिंट / PDF लेआउट
+
 <div align="center">
   <a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003847.jpg">
-    <img src="screenshots/IMG_20261207_003847.jpg" alt="1-Page PDF Print View" width="85%">
+    <img src="screenshots/IMG_20261207_003847.jpg" alt="Single-page A4 attendance card print layout" width="88%">
   </a>
+  <br>
+  <sub>Print-friendly A4 लेआउट — browser में Print चुनें और PDF में सेव करें।</sub>
 </div>
-<p align="center"><i>बिना किसी अनावश्यक बटन के साफ़-सुथरा A4 प्रिंट और PDF लेआउट।</i></p>
-</details>
 
----
+## शुरुआत कैसे करें
 
-## 📁 प्रोजेक्ट स्ट्रक्चर (Project Structure)
+### Live Demo
+
+[🌐 ऐप खोलें](https://kgshankar527.github.io/Vp-Attendance-Card-/) — किसी आधुनिक ब्राउज़र में साइट खोलें।
+
+### अपने डिवाइस पर चलाएँ
+
+1. Repository से [`index.html`](https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/index.html) डाउनलोड करें।
+2. इसे Chrome, Edge, Firefox या Safari जैसे आधुनिक browser में खोलें।
+3. कोई package installation, build command या server setup आवश्यक नहीं है।
+
+## उपयोग करने का तरीका
+
+1. **कंपनी सेट करें:** कार्ड के शीर्ष पर कंपनी का नाम और पता क्लिक करके लिखें।
+2. **कर्मचारी जोड़ें:** `+ Add Worker` पर क्लिक करके कर्मचारी का नाम, Card No./ID और पता भरें। आवश्यकता के अनुसार `Edit` या `Delete` इस्तेमाल करें।
+3. **महीना और दर चुनें:** कर्मचारी चुनें, महीना सेट करें, फिर `Rate / Day` दर्ज करें। चाहें तो `All Time Rate / Hr` भी सेट करें; खाली छोड़ने पर दर दैनिक वेतन ÷ 8 से निकाली जाती है।
+4. **दैनिक एंट्री भरें:** हर दिन के लिए `P` (Present), `A` (Absent) या `½` (Half Day) चुनें। overtime घंटे, उपादेयता और हस्ताक्षर भी दर्ज करें।
+5. **रिपोर्ट देखें:** `All Workers Report` से चुने महीने की टीम रिपोर्ट और Grand Total खोलें।
+6. **PDF/प्रिंट सेव करें:** `Print / 1-Page PDF` या रिपोर्ट के Print विकल्प पर क्लिक करें। Browser print dialog में PDF के रूप में सेव कर सकते हैं।
+7. **बैकअप रखें:** `Backup` से JSON फ़ाइल डाउनलोड करें। दूसरे browser/device पर `Restore` से वही फ़ाइल import करें।
+
+## सैलरी कैलकुलेशन
+
+ऐप में दिखाए जाने वाले वेतन का आधार:
 
 ```text
-attendance-card-salary-sheet/
-├── index.html                           # मुख्य सिंगल-फ़ाइल वेब एप्लिकेशन
-├── README.md                            # प्रोजेक्ट डॉक्यूमेंटेशन और गाइड
-├── screenshots/                         # एप्लिकेशन के स्क्रीनशॉट्स
-│   ├── IMG_20261207_003738.jpg          # दैनिक अटेंडेंस कार्ड व UI व्यू
-│   ├── IMG_20261207_003811.jpg          # सभी वर्कर्स की मासिक सैलरी शीट
-│   └── IMG_20261207_003847.jpg          # 1-पे��� A4 PDF प्रिंट लेआउट
-└── backups/                             # (वैकल्पिक) एक्सपोर्ट की गई JSON बैकअप फ़ाइलें
+Effective Days = Present (P) + (Half Day × 0.5)
+
+Overtime Rate = Custom Hourly Rate
+                 या, यदि खाली हो: Rate / Day ÷ 8
+
+Gross Salary = (Effective Days × Rate / Day)
+               + (Total Overtime Hours × Overtime Rate)
+
+Net Salary = Gross Salary − Total Advance / उपादेयता
 ```
 
----
+`A` (Absent) को प्रभावी कार्यदिवस में नहीं जोड़ा जाता। गणना में दर और एंट्री सही भरना सुनिश्चित करें; रिपोर्ट को आधिकारिक payroll record बनाने से पहले अपने हिसाब से जाँच लें।
 
-## 📖 उपयोग कैसे करें (Quick Start Guide)
+## डेटा, बैकअप और गोपनीयता
 
-1. **डाउनलोड करें:** इस रिपॉज़िटरी से `index.html` फ़ाइल डाउनलोड करें।
-2. **ब्राउज़र में चलाएं:** फ़ाइल को **Google Chrome**, **Microsoft Edge** या **Safari** में खोलें—इसके लिए इंटरनेट की आवश्यकता नहीं है।
-3. **कंपनी और वर्कर सेटअप:** सबसे ऊपर क्लिक करके अपनी **कंपनी का नाम** व **पता** लिखें, फिर `+ Add Worker` पर क्लिक करके वर्कर्स जोड़ें।
-4. **दैनिक एंट्री करें:** महीना और दैनिक रेट (`Rate / Day`) भरें, फिर रोज़ाना की हाज़िरी (`P`, `A`, `½`), ओवरटाइम घंटे और उपादेयता दर्ज करें।
-5. **PDF प्रिंट और बैकअप:** महीने के अंत में **Print / 1-Page PDF** से कार्ड सेव करें और डेटा सुरक्षित रखने के लिए **💾 Backup (Export)** बटन से `.json` फ़ाइल डाउनलोड करें।
+- रिकॉर्ड browser के `localStorage` में सेव होते हैं — वे अपने आप repository या किसी server पर upload नहीं होते।
+- डेटा उसी browser और device पर उपलब्ध रहता है। Browser storage साफ़ करने, private/incognito session बंद करने या device बदलने पर डेटा खो सकता है।
+- नियमित रूप से **JSON Backup** डाउनलोड करके सुरक्षित स्थान पर रखें। Restore मौजूदा ऐप डेटा को imported backup से बदल सकता है; import से पहले वर्तमान डेटा का backup लेना बेहतर है।
+- कर्मचारी डेटा संवेदनशील हो सकता है। साझा या सार्वजनिक डिवाइस पर उपयोग करते समय सावधानी रखें और backup फ़ाइल को सुरक्षित रखें।
+- PDF, browser के print dialog से बनाया जाता है; ऐप किसी बाहरी PDF सेवा का उपयोग नहीं करता।
 
----
+## प्रोजेक्ट स्ट्रक्चर
 
-## 🛠️ उपयोग की गई तकनीक (Tech Stack)
+```text
+Vp-Attendance-Card-/
+├── index.html                           # पूरा web app: HTML, CSS और JavaScript
+├── README.md                            # प्रोजेक्ट गाइड
+└── screenshots/
+    ├── IMG_20261207_003738.jpg          # ऐप UI / attendance card / backup controls
+    ├── IMG_20261207_003811.jpg          # सभी कर्मचारियों की monthly salary report
+    └── IMG_20261207_003847.jpg          # A4 print/PDF layout
+```
 
-* **Frontend:** HTML5, CSS3 (Grid, Flexbox, Sticky Table Headers, `@media print` A4 Layout)
-* **Logic & Storage:** Vanilla JavaScript (ES6+), Browser `localStorage` Auto-Save, `FileReader` & `Blob` API (JSON Backup/Restore)
+## टेक्नोलॉजी
+
+- **HTML5** — ऐप का markup
+- **CSS3** — responsive layout, grid/flexbox, sticky attendance table और A4 print styling
+- **Vanilla JavaScript (ES6+)** — worker management, attendance entries और salary calculations
+- **Browser APIs** — `localStorage`, `FileReader`, `Blob` और browser print
+
+## समस्या या सुझाव
+
+Bug report, सुधार का सुझाव या feature request साझा करने के लिए [GitHub Issues](https://github.com/kgshankar527/Vp-Attendance-Card-/issues) खोलें। कोड देखने के लिए [`index.html`](https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/index.html) खोलें।
 
 ---
 
 <div align="center">
-  <sub>Built with ❤️ by <b>Gauri Shankar Katara</b> (<a href="https://github.com">@kgshankar</a>) • Made for Simple & Fast Workforce Management</sub>
+
+**सरल और तेज़ workforce management के लिए ❤️ से बनाया गया**  
+**Gauri Shankar Katara** · [GitHub Profile](https://github.com/kgshankar527)
+
+<a href="https://kgshankar527.github.io/Vp-Attendance-Card-/">
+  <img src="https://img.shields.io/badge/🚀_Launch-VP_Attendance_Card-6C3CE9?style=for-the-badge" alt="Launch VP Attendance Card">
+</a>
+
 </div>
-
-![Live Site](https://img.shields.io/badge/Live_VP_Attendance_Card-000000?style=for-the-badge&logo=github)
-[![GitHub](https://img.shields.io/badge/GitHub-kgshankar527-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kgshankar527)
-
-[![Repository](https://img.shields.io/badge/Repository-Vp--Attendance--Card--25-512BD4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kgshankar527/Vp-Attendance-Card-)
-
-[![Live Site](https://img.shields.io/badge/Live_Site-Visit_Now-00C853?style=for-the-badge&logo=githubpages&logoColor=white)](https://kgshankar527.github.io/Vp-Attendance-Card-/)
-
-[![Stars](https://img.shields.io/github/stars/kgshankar527/Vp-Attendance-Card-?style=for-the-badge&color=FFD700&logo=github&logoColor=black)](https://github.com/kgshankar527/Vp-Attendance-Card-/stargazers)
-
-[![Forks](https://img.shields.io/github/forks/kgshankar527/Vp-Attendance-Card-?style=for-the-badge&color=00BCD4&logo=github&logoColor=white)](https://github.com/kgshankar527/Vp-Attendance-Card-/forks)
-
-[![Issues](https://img.shields.io/github/issues/kgshankar527/Vp-Attendance-Card-?style=for-the-badge&color=F44336&logo=github&logoColor=white)](https://github.com/kgshankar527/Vp-Attendance-Card-/issues)
-
-[![Last Commit](https://img.shields.io/github/last-commit/kgshankar527/Vp-Attendance-Card-?style=for-the-badge&color=2196F3&logo=git&logoColor=white)](https://github.com/kgshankar527/Vp-Attendance-Card-/commits)
-
-[![Top Language](https://img.shields.io/github/languages/top/kgshankar527/Vp-Attendance-Card-?style=for-the-badge&color=FF5722&logo=html5&logoColor=white)](https://github.com/kgshankar527/Vp-Attendance-Card-)

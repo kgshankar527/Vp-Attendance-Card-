@@ -7,6 +7,8 @@
 **छोटे व्यवसायों, दुकानों, फ़ैक्ट्रियों और टीमों के लिए — बिना सर्वर, लॉगिन या किसी जटिल सेटअप के।**
 
 <p>
+  [![Download Release](https://img.shields.io/badge/Download-v1.0.0-2563EB?style=for-the-badge&logo=github)](https://github.com/kgshankar527/Vp-Attendance-Card-/archive/refs/tags/v1.0.0.zip)
+  
   <a href="https://kgshankar527.github.io/Vp-Attendance-Card-/"><strong>🌐 Live Demo</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/index.html"><strong>📄 ऐप का कोड</strong></a>

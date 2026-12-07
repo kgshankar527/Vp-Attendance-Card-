@@ -116,21 +116,7 @@ attendance-card-salary-sheet/
 <div align="center">
   <sub>Built with ❤️ by <b>Gauri Shankar Katara</b> (<a href="https://github.com">@kgshankar</a>) • Made for Simple & Fast Workforce Management</sub>
 </div>
-[![GitHub](https://img.shields.io/badge/GitHub-kgshankar527-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kgshankar527)
 
-[![Repository](https://img.shields.io/badge/Repository-Vp--Attendance--Card--25-512BD4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kgshankar527/Vp-Attendance-Card-)
-
-[![Live Site](https://img.shields.io/badge/Live_Site-Visit_Now-00C853?style=for-the-badge&logo=githubpages&logoColor=white)](https://kgshankar527.github.io/Vp-Attendance-Card-/)
-
-[![Stars](https://img.shields.io/github/stars/kgshankar527/Vp-Attendance-Card-?style=for-the-badge&color=FFD700&logo=github&logoColor=black)](https://github.com/kgshankar527/Vp-Attendance-Card-/stargazers)
-
-[![Forks](https://img.shields.io/github/forks/kgshankar527/Vp-Attendance-Card-?style=for-the-badge&color=00BCD4&logo=github&logoColor=white)](https://github.com/kgshankar527/Vp-Attendance-Card-/forks)
-
-[![Issues](https://img.shields.io/github/issues/kgshankar527/Vp-Attendance-Card-?style=for-the-badge&color=F44336&logo=github&logoColor=white)](https://github.com/kgshankar527/Vp-Attendance-Card-/issues)
-
-[![Last Commit](https://img.shields.io/github/last-commit/kgshankar527/Vp-Attendance-Card-?style=for-the-badge&color=2196F3&logo=git&logoColor=white)](https://github.com/kgshankar527/Vp-Attendance-Card-/commits)
-
-[![Top Language](https://img.shields.io/github/languages/top/kgshankar527/Vp-Attendance-Card-?style=for-the-badge&color=FF5722&logo=html5&logoColor=white)](https://github.com/kgshankar527/Vp-Attendance-Card-)
 ![Live Site](https://img.shields.io/badge/Live_VP_Attendance_Card-000000?style=for-the-badge&logo=github)
 [![GitHub](https://img.shields.io/badge/GitHub-kgshankar527-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kgshankar527)
 

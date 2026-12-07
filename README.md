@@ -205,3 +205,4 @@ Bug report, सुधार का सुझाव या feature request सा
 </a>
 
 </div>
+[![Download Release](https://img.shields.io/badge/Download-v1.0.0-2563EB?style=for-the-badge&logo=github)](https://github.com/kgshankar527/Vp-Attendance-Card-/releases/tag/v1.0.0)

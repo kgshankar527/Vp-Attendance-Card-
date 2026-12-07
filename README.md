@@ -1,3 +1,13 @@
+<!-- GitHub Pages Badge -->
+<a href="https://kgshankar527.github.io/Vp-Attendance-Card-/">
+  <img src="https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-222222?style=flat-square&logo=github" alt="Hosted on GitHub Pages">
+</a>
+
+<!-- Mobile Friendly / Responsive Badge -->
+<img src="https://img.shields.io/badge/UI-Mobile%20Friendly-success?style=flat-square" alt="UI Mobile Friendly">
+
+<!-- Web App / Android Wrapper Ready Badge -->
+<img src="https://img.shields.io/badge/Platform-Web%20%26%20Android%20APK-brightgreen?style=flat-square" alt="Platform Web & Android APK">
 <div align="center">
 
 # 📋 Attendance Card & Monthly Salary Sheet
@@ -17,9 +27,19 @@
     <img src="https://img.shields.io/badge/Status-Active-purple" alt="Status — Open project">
   </a>
 </p>
+<!-- Domain / Use Case Badge -->
+<img src="https://img.shields.io/badge/Use%20Case-Workplace%20Attendance-blueviolet?style=flat-square" alt="Use Case Workplace Attendance">
+
+<!-- Version Badge -->
+<img src="https://img.shields.io/badge/Version-v1.0-informational?style=flat-square" alt="Version v1.0">
 *एक हल्का, तेज़ और बिना इंटरनेट चलने वाला सिंगल-फ़ाइल वेब एप्लिकेशन—जिसे विशेष रूप से छोटे व्यवसायों, फ़ैक्ट्रियों, ठेकेदारों और दुकानों के वर्कर्स की दैनिक उपस्थिति, ओवरटाइम (All Time), एडवांस (उपादेयता) और मासिक सैलरी का सटीक हिसाब रखने के लिए डिज़ाइन किया गया है।*
 
 [📸 स्क्रीनशॉट्स](#-स्क्रीनशॉट्स-screenshots) • [✨ मुख्य विशेषताएँ](#-मुख्य-विशेषताएँ-key-features) • [🧮 सैलरी फ़ॉर्मूला](#-सैलरी-कैलकुलेशन-फ़ॉर्मूला-calculation-logic) • [📖 उपयोग गाइड](#-उपयोग-कैसे-करें-quick-start-guide)
+<!-- Domain / Use Case Badge -->
+<img src="https://img.shields.io/badge/Use%20Case-Workplace%20Attendance-blueviolet?style=flat-square" alt="Use Case Workplace Attendance">
+
+<!-- Version Badge -->
+<img src="https://img.shields.io/badge/Version-v1.0-informational?style=flat-square" alt="Version v1.0">
 
 </div>
 

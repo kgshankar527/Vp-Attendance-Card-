@@ -202,7 +202,9 @@ Bug report, सुधार का सुझाव या feature request सा
 
 <a href="https://kgshankar527.github.io/Vp-Attendance-Card-/">
   <img src="https://img.shields.io/badge/🚀_Launch-VP_Attendance_Card-6C3CE9?style=for-the-badge" alt="Launch VP Attendance Card">
+
+  [![Download Release](https://img.shields.io/badge/Download-v1.0.0-2563EB?style=for-the-badge&logo=github)](https://github.com/kgshankar527/Vp-Attendance-Card-/releases/tag/v1.0.0)
 </a>
 
 </div>
-[![Download Release](https://img.shields.io/badge/Download-v1.0.0-2563EB?style=for-the-badge&logo=github)](https://github.com/kgshankar527/Vp-Attendance-Card-/releases/tag/v1.0.0)
+

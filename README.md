@@ -4,10 +4,14 @@
 </a>
 
 <!-- Mobile Friendly / Responsive Badge -->
-<img src="https://img.shields.io/badge/UI-Mobile%20Friendly-success?style=flat-square" alt="UI Mobile Friendly">
+<a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003738.jpg">
+  <img src="https://img.shields.io/badge/UI-Mobile%20Friendly-success?style=flat-square" alt="UI Mobile Friendly — View screenshot">
+</a>
 
 <!-- Web App / Android Wrapper Ready Badge -->
-<img src="https://img.shields.io/badge/Platform-Web%20%26%20Android%20APK-brightgreen?style=flat-square" alt="Platform Web & Android APK">
+<a href="https://kgshankar527.github.io/Vp-Attendance-Card-/">
+  <img src="https://img.shields.io/badge/Platform-Web%20%26%20Android%20APK-brightgreen?style=flat-square" alt="Platform Web & Android APK">
+</a>
 <div align="center">
 
 # 📋 Attendance Card & Monthly Salary Sheet
@@ -28,7 +32,9 @@
   </a>
 </p>
 <!-- Domain / Use Case Badge -->
-<img src="https://img.shields.io/badge/Use%20Case-Workplace%20Attendance-blueviolet?style=flat-square" alt="Use Case Workplace Attendance">
+<a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003738.jpg">
+  <img src="https://img.shields.io/badge/Use%20Case-Workplace%20Attendance-blueviolet?style=flat-square" alt="Use Case Workplace Attendance — View screenshot">
+</a>
 
 <!-- Version Badge -->
 <img src="https://img.shields.io/badge/Version-v1.0-informational?style=flat-square" alt="Version v1.0">
@@ -36,10 +42,14 @@
 
 [📸 स्क्रीनशॉट्स](#-स्क्रीनशॉट्स-screenshots) • [✨ मुख्य विशेषताएँ](#-मुख्य-विशेषताएँ-key-features) • [🧮 सैलरी फ़ॉर्मूला](#-सैलरी-कैलकुलेशन-फ़ॉर्मूला-calculation-logic) • [📖 उपयोग गाइड](#-उपयोग-कैसे-करें-quick-start-guide)
 <!-- PDF Report Badge -->
-<img src="https://img.shields.io/badge/Export-PDF%20Report-red?style=flat-square" alt="Export PDF Report">
+<a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003811.jpg">
+  <img src="https://img.shields.io/badge/Export-PDF%20Report-red?style=flat-square" alt="Export PDF Report — View report screenshot">
+</a>
 
 <!-- JSON Backup & Restore Badge -->
-<img src="https://img.shields.io/badge/Backup-JSON%20Save%20%26%20Restore-teal?style=flat-square" alt="Backup JSON Save & Restore">
+<a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003738.jpg">
+  <img src="https://img.shields.io/badge/Backup-JSON%20Save%20%26%20Restore-teal?style=flat-square" alt="Backup JSON Save & Restore — View screenshot">
+</a>
 
 <!-- Local Storage / Offline Ready Badge -->
 <img src="https://img.shields.io/badge/Storage-LocalStorage%20%7C%20Offline-lightgrey?style=flat-square" alt="Storage LocalStorage Offline">
@@ -89,7 +99,9 @@
 
 ### 1️⃣ दैनिक अटेंडेंस कार्ड (Individual Attendance Card)
 <div align="center">
-  <img src="screenshots/IMG_20261207_003738.jpg" alt="Attendance Card View" width="85%">
+  <a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003738.jpg">
+    <img src="screenshots/IMG_20261207_003738.jpg" alt="Attendance Card View" width="85%">
+  </a>
 </div>
 <p align="center"><i>एडिटेबल कंपनी हेडर, ऑटो-वॉटरमार्क लोगो, वर्कर विवरण और दैनिक उपस्थिति व उपादेयता एंट्री।</i></p>
 
@@ -97,7 +109,9 @@
 <summary><b>📊 2️⃣ सभी वर्कर्स की मासिक सैलरी शीट देखने के लिए क्लिक करें (All Workers Monthly Report)</b></summary>
 <br>
 <div align="center">
-  <img src="screenshots/IMG_20261207_003811.jpg" alt="Monthly Salary Report" width="85%">
+  <a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003811.jpg">
+    <img src="screenshots/IMG_20261207_003811.jpg" alt="Monthly Salary Report" width="85%">
+  </a>
 </div>
 <p align="center"><i>एक ही क्लिक में सभी वर्कर्स की मासिक उपस्थिति, ओवरटाइम, उपादेयता कटौती और Grand Total की रिपोर्ट।</i></p>
 </details>
@@ -106,7 +120,9 @@
 <summary><b>🖨️ 3️⃣ 1-पेज A4 PDF प्रिंट लेआउट देखने के लिए क्लिक करें (Single-Page PDF Print View)</b></summary>
 <br>
 <div align="center">
-  <img src="screenshots/IMG_20261207_003847.jpg" alt="1-Page PDF Print View" width="85%">
+  <a href="https://github.com/kgshankar527/Vp-Attendance-Card-/blob/main/screenshots/IMG_20261207_003847.jpg">
+    <img src="screenshots/IMG_20261207_003847.jpg" alt="1-Page PDF Print View" width="85%">
+  </a>
 </div>
 <p align="center"><i>बिना किसी अनावश्यक बटन के साफ़-सुथरा A4 प्रिंट और PDF लेआउट।</i></p>
 </details>
@@ -120,9 +136,9 @@ attendance-card-salary-sheet/
 ├── index.html                           # मुख्य सिंगल-फ़ाइल वेब एप्लिकेशन
 ├── README.md                            # प्रोजेक्ट डॉक्यूमेंटेशन और गाइड
 ├── screenshots/                         # एप्लिकेशन के स्क्रीनशॉट्स
-│   ├── IMG_20261207_003738.jpg          # दैनिक अटेंडेंस कार्ड व्यू
+│   ├── IMG_20261207_003738.jpg          # दैनिक अटेंडेंस कार्ड व UI व्यू
 │   ├── IMG_20261207_003811.jpg          # सभी वर्कर्स की मासिक सैलरी शीट
-│   └── IMG_20261207_003847.jpg          # 1-पेज A4 PDF प्रिंट लेआउट
+│   └── IMG_20261207_003847.jpg          # 1-पे��� A4 PDF प्रिंट लेआउट
 └── backups/                             # (वैकल्पिक) एक्सपोर्ट की गई JSON बैकअप फ़ाइलें
 ```
 
@@ -165,29 +181,3 @@ attendance-card-salary-sheet/
 [![Last Commit](https://img.shields.io/github/last-commit/kgshankar527/Vp-Attendance-Card-?style=for-the-badge&color=2196F3&logo=git&logoColor=white)](https://github.com/kgshankar527/Vp-Attendance-Card-/commits)
 
 [![Top Language](https://img.shields.io/github/languages/top/kgshankar527/Vp-Attendance-Card-?style=for-the-badge&color=FF5722&logo=html5&logoColor=white)](https://github.com/kgshankar527/Vp-Attendance-Card-)
-
-## 📸 स्क्रीनशॉट्स (Screenshots)
-
-### 1️⃣ UI — दैनिक अटेंडेंस कार्ड
-<div align="center">
-  <img src="screenshots/IMG_20261207_003738.jpg" alt="Attendance Card UI" width="85%">
-</div>
-<p align="center"><i>दैनिक उपस्थिति और उपादेयता एंट्री वाला अटेंडेंस कार्ड।</i></p>
-
-### 2️⃣ रिपोर्ट — सभी वर्कर्स की मासिक सैलरी शीट
-<div align="center">
-  <img src="screenshots/IMG_20261207_003811.jpg" alt="Monthly Salary Report" width="85%">
-</div>
-<p align="center"><i>सभी वर्कर्स की मासिक उपस्थिति, ओवरटाइम, उपादेयता कटौती और Grand Total की रिपोर्ट।</i></p>
-
-### 3️⃣ PDF — 1-पेज A4 प्रिंट लेआउट
-<div align="center">
-  <img src="screenshots/IMG_20261207_003847.jpg" alt="1-Page A4 PDF Print View" width="85%">
-</div>
-<p align="center"><i>साफ़-सुथरा A4 प्रिंट और PDF लेआउट।</i></p>
-
-### 4️⃣ Backup & Restore
-<div align="center">
-  <img src="screenshots/IMG_20261207_003738.jpg" alt="Backup and Restore UI" width="85%">
-</div>
-<p align="center"><i>डेटा को JSON फ़ाइल में बैकअप और Restore करने के कंट्रोल।</i></p>

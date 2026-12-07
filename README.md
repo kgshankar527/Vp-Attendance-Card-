@@ -4,9 +4,9 @@
 ### **स्मार्ट ऑफ़लाइन वर्कर अटेंडेंस, ओवरटाइम और पेरोल मैनेजमेंट सिस्टम**
 <p>
   <img src="https://img.shields.io/badge/Language-HTML%20%7C%20CSS%20%7C%20JavaScript-orange" alt="Language">
-  <img src="https://img.shields.io/badge/Author-Gauri%20Shankar%20Katara-blue" alt="Author">
+<br>  <img src="https://img.shields.io/badge/Author-Gauri%20Shankar%20Katara-blue" alt="Author">
 <br>  <img src="https://img.shields.io/badge/Date-2026--10--06-brightgreen" alt="Date">
-  <img src="https://img.shields.io/badge/Status-Active-brightpink" alt="Status">
+ <br> <img src="https://img.shields.io/badge/Status-Active-brightpink" alt="Status">
 </p>
 *एक हल्का, तेज़ और बिना इंटरनेट चलने वाला सिंगल-फ़ाइल वेब एप्लिकेशन—जिसे विशेष रूप से छोटे व्यवसायों, फ़ैक्ट्रियों, ठेकेदारों और दुकानों के वर्कर्स की दैनिक उपस्थिति, ओवरटाइम (All Time), एडवांस (उपादेयता) और मासिक सैलरी का सटीक हिसाब रखने के लिए डिज़ाइन किया गया है।*
 

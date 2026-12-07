@@ -2,17 +2,12 @@
 
 # 📋 Attendance Card & Monthly Salary Sheet
 ### **स्मार्ट ऑफ़लाइन वर्कर अटेंडेंस, ओवरटाइम और पेरोल मैनेजमेंट सिस्टम**
-
-<p align="center">
-  [![Language](https://img.shields.io/badge/Language-HTML%20%7C%20CSS%20%7C%20JavaScript-orange)](#)
-  [![Author](https://img.shields.io/badge/Author-Gauri%20Shankar%20Katara-blue)](#)
-  [![Date](https://img.shields.io/badge/Date-2026--10--06-brightgreen)](#)
-[![Status](https://img.shields.io/badge/Status-Active-brightpink)](#)
+<p>
+  <img src="https://img.shields.io/badge/Language-HTML%20%7C%20CSS%20%7C%20JavaScript-orange" alt="Language">
+  <img src="https://img.shields.io/badge/Author-Gauri%20Shankar%20Katara-blue" alt="Author">
+  <img src="https://img.shields.io/badge/Date-2026--10--06-brightgreen" alt="Date">
+  <img src="https://img.shields.io/badge/Status-Active-brightpink" alt="Status">
 </p>
-![Language](https://img.shields.io/badge/Language-HTML%20%7C%20CSS%20%7C%20JavaScript-orange)
-![Author](https://img.shields.io/badge/Author-Gauri%20Shankar%20Katara-blue)
-![Date](https://img.shields.io/badge/Date-2026--12--07-brightgreen)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 *एक हल्का, तेज़ और बिना इंटरनेट चलने वाला सिंगल-फ़ाइल वेब एप्लिकेशन—जिसे विशेष रूप से छोटे व्यवसायों, फ़ैक्ट्रियों, ठेकेदारों और दुकानों के वर्कर्स की दैनिक उपस्थिति, ओवरटाइम (All Time), एडवांस (उपादेयता) और मासिक सैलरी का सटीक हिसाब रखने के लिए डिज़ाइन किया गया है।*
 
 [📸 स्क्रीनशॉट्स](#-स्क्रीनशॉट्स-screenshots) • [✨ मुख्य विशेषताएँ](#-मुख्य-विशेषताएँ-key-features) • [🧮 सैलरी फ़ॉर्मूला](#-सैलरी-कैलकुलेशन-फ़ॉर्मूला-calculation-logic) • [📖 उपयोग गाइड](#-उपयोग-कैसे-करें-quick-start-guide)

@@ -450,6 +450,175 @@
     font-size: 13px;
   }
 
+  /* Mobile layout */
+  @media (max-width: 600px) {
+    body {
+      padding: 6px;
+    }
+    .card {
+      max-width: 100%;
+      padding: 8px;
+      border-radius: 5px;
+    }
+    .header-top-bar {
+      align-items: flex-start;
+    }
+    .backup-group {
+      flex-wrap: wrap;
+    }
+    .btn-top-util {
+      padding: 5px 7px;
+      font-size: 11px;
+    }
+    h1.company-name {
+      font-size: 17px;
+      line-height: 1.25;
+    }
+    .addr {
+      max-width: 100%;
+      font-size: 11.5px;
+    }
+    .editable-field {
+      min-width: 0;
+      max-width: 100%;
+    }
+    .top-controls {
+      padding: 8px;
+    }
+    .control-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+    .control-group,
+    .control-group[style] {
+      flex: none !important;
+      min-width: 0;
+    }
+    .control-group:first-child {
+      grid-column: 1 / -1;
+    }
+    .control-group select,
+    .control-group input {
+      min-width: 0;
+      font-size: 13px;
+    }
+    .worker-actions {
+      flex-wrap: wrap;
+    }
+    .save-badge {
+      grid-column: 1 / -1;
+    }
+    .info-grid {
+      grid-template-columns: 1fr 1fr;
+      font-size: 11.5px;
+    }
+    .info-item {
+      min-width: 0;
+      padding: 5px 6px;
+      gap: 4px;
+    }
+    .info-label {
+      white-space: normal;
+    }
+    .info-val {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .table-wrapper {
+      max-height: 390px;
+    }
+    table.att-table {
+      min-width: 100%;
+      table-layout: fixed;
+    }
+    table.att-table th,
+    table.att-table td {
+      padding: 4px 2px;
+      font-size: 10.5px;
+      overflow-wrap: anywhere;
+    }
+    table.att-table th {
+      line-height: 1.15;
+    }
+    select.st,
+    input.num-input {
+      font-size: 11px;
+    }
+    .total-grid,
+    .calc-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .total-box,
+    .calc-box {
+      border-bottom: 1px solid #ccc;
+      font-size: 10.5px;
+    }
+    .total-box:nth-child(2n),
+    .calc-box:nth-child(2n) {
+      border-right: none;
+    }
+    .total-box:nth-last-child(-n+2),
+    .calc-box:nth-last-child(-n+2) {
+      border-bottom: none;
+    }
+    .total-box span,
+    .calc-box span {
+      font-size: 14px;
+    }
+    .sign-row {
+      gap: 8px;
+      padding: 0;
+      margin-top: 18px;
+    }
+    .sign-block {
+      min-width: 0;
+      width: 50%;
+      font-size: 11.5px;
+    }
+    .sign-val {
+      min-height: 20px;
+      padding: 2px 3px;
+      font-size: 13px;
+    }
+    .action-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+      margin-top: 12px;
+    }
+    .btn-main {
+      width: 100%;
+      min-height: 38px;
+      padding: 7px 5px;
+      font-size: 11.5px;
+    }
+    .report-header {
+      padding: 8px;
+    }
+    .report-header > div:last-child {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 360px) {
+    .control-row {
+      grid-template-columns: 1fr;
+    }
+    .control-group:first-child {
+      grid-column: 1;
+    }
+    .info-grid {
+      grid-template-columns: 1fr;
+    }
+    .info-item:nth-child(2n) {
+      border-right: none;
+    }
+    .action-bar {
+      grid-template-columns: 1fr;
+    }
+  }
+
   /* Single Page A4 Print Optimization */
   @page {
     size: A4 portrait;
